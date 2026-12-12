@@ -17,6 +17,7 @@ jobs:
       - name: Tap this repository
         run: |
           brew tap gajeroll/tap "$(pwd)"
+          brew trust gajeroll/tap
       - name: Style
         run: brew style --cask gajeroll/tap
       - name: Audit

@@ -1,6 +1,6 @@
 cask "kinko" do
-  version "0.1.0"
-  sha256 "26c943e4bd2ac09906d15b5c816b9af19874208d2e8483a47268fd875450d401"
+  version "0.2.0"
+  sha256 "584f8dec9ca882422651059b2d3e513e52a1e234fedd24e5fff1bd2546dc5a4d"
 
   url "https://releases.kinko.gajeroll.com/v#{version}/Kinko_#{version}_aarch64.dmg"
   name "Kinko"

@@ -1,0 +1,7 @@
+584f8dec9ca882422651059b2d3e513e52a1e234fedd24e5fff1bd2546dc5a4d  Kinko_0.2.0_aarch64.dmg
+d75a0fa19ba59d68d4e9f6f4f78a59af21cc3ddd266422263ee41d769053a6b2  Kinko_0.2.0_aarch64.app.tar.gz
+8cfc522ca72534fe7aa7f7008f60b3484a48f4b5b8dadad146c301385b0e6c74  Kinko_0.2.0_aarch64.app.tar.gz.sig
+a65ee574df7d77029d99071731aa09e220a70f0675a11b6c1e966ff5b4621b44  kinko-cli-v0.2.0-aarch64-apple-darwin.tar.gz
+23d0f44a0e0eb6ed27d41c00474914195103c50718d8367b0eaa7ee789364ea5  kinko-cli-v0.2.0-x86_64-apple-darwin.tar.gz
+5b2c0d2547ffa5d39737f786c135936f6a3c3e09fcaf29f4599b4297c2d55c1a  kinko-cli-v0.2.0-x86_64-unknown-linux-gnu.tar.gz
+01856c80ef667dd513ff97f91d77020bd9b80d81f840188b17806a1499d8bb5c  kinko-cli-v0.2.0-aarch64-unknown-linux-gnu.tar.gz
